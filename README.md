@@ -1,5 +1,4 @@
 <img width="982" height="712" alt="Clustered" src="https://github.com/user-attachments/assets/f24bd160-3406-46bd-990e-76aadbd4ee18" />
-<img width="1057" height="730" alt="CS Dashboard_Final" src="https://github.com/user-attachments/assets/02cbfb2d-9eb6-4239-ab2d-6bbfec3c29c7" />
 <img width="1057" height="730" alt="CS Dashboard_Final" src="https://github.com/user-attachments/assets/592ff963-91d2-4144-9770-ddb1a6d2870c" />
 # customer-segmentation-retail-analytics
 End-to-end customer segmentation and retail analytics using MySQL, Python, and Power BI
